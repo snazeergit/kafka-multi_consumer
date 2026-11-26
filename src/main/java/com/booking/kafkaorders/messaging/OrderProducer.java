@@ -1,6 +1,6 @@
-package com.example.kafkaorders.messaging;
+package com.booking.kafkaorders.messaging;
 
-import com.example.kafkaorders.event.OrderEvent;
+import com.booking.kafkaorders.event.OrderEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.kafka.core.KafkaTemplate;
@@ -9,7 +9,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class OrderProducer {
     private static final Logger log = LoggerFactory.getLogger(OrderProducer.class);
-    private static final String TOPIC = "orders";
+    private static final String TOPIC = "orders_topic";
 
     private final KafkaTemplate<String, OrderEvent> kafkaTemplate;
 
@@ -24,7 +24,7 @@ public class OrderProducer {
                         log.error("Failed to publish order {}", event.orderId(), error);
                         return;
                     }
-                    log.info("Published order {} to topic={} partition={} offset={}",
+                    log.info(" Published order:  id= {} | topic={} | partition={} | offset={}",
                             event.orderId(), result.getRecordMetadata().topic(),
                             result.getRecordMetadata().partition(), result.getRecordMetadata().offset());
                 });

@@ -1,4 +1,4 @@
-package com.example.kafkaorders.event;
+package com.booking.kafkaorders.event;
 
 import java.time.Instant;
 

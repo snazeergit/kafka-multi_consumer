@@ -1,4 +1,4 @@
-package com.example.kafkaorders.api;
+package com.booking.kafkaorders.api;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Positive;

@@ -1,7 +1,7 @@
-package com.example.kafkaorders.api;
+package com.booking.kafkaorders.api;
 
-import com.example.kafkaorders.event.OrderEvent;
-import com.example.kafkaorders.messaging.OrderProducer;
+import com.booking.kafkaorders.event.OrderEvent;
+import com.booking.kafkaorders.messaging.OrderProducer;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.PostMapping;

@@ -27,7 +27,7 @@ A small learning app: `POST /orders` publishes an order event to Kafka topic `or
    ```bash
    curl -i -X POST http://localhost:8080/orders \
      -H 'Content-Type: application/json' \
-     -d '{"item":"coffee","quantity":2}'
+     -d '{"item":"tea","quantity":2}'
    ```
 
    The endpoint returns `202 Accepted` and the generated order event. The app logs the producer's topic/partition/offset and the consumer's received event.
